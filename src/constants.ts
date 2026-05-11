@@ -1,11 +1,14 @@
-import { RoadmapSection, InterviewTip, MockQuestion } from './types';
+import { RoadmapSection, InterviewTip, Service, Project, TeamMember, MockQuestion } from './types';
 
 export const CONTACT_INFO = {
   email: 'uabtechhub@gmail.com',
   phone: '7981422156',
   whatsapp: '917981422156', 
   linkedin: 'https://www.linkedin.com/company/uab-tech-hub/',
+  github: 'https://github.com/kingcodersai-sys',
+  youtube: 'https://www.youtube.com/@UABTechInnovations',
   location: 'Bengaluru, India',
+  mapsLink: 'https://www.google.com/maps/search/?api=1&query=Bengaluru+India',
 };
 
 export const ROADMAP_DATA: RoadmapSection[] = [
@@ -135,9 +138,35 @@ export const MOCK_QUESTIONS: MockQuestion[] = [
   },
 ];
 
+export const SERVICES: Service[] = [
+  { id: '1', title: 'AI Development Solutions', description: 'Custom LLM integrations, predictive analytics, and automated decision-making systems.', icon: 'Brain' },
+  { id: '2', title: 'Full Stack Web Applications', description: 'Scalable, high-performance web platforms built with modern stacks (React, Node, Go).', icon: 'Layout' },
+  { id: '3', title: 'LMS & Learning Ecosystems', description: 'Comprehensive enterprise learning platforms with automated tracking and assessment.', icon: 'BookOpen' },
+  { id: '4', title: 'Virtual Internship Platforms', description: 'Seamless environments for managing and scaling remote internship programs.', icon: 'Monitor' },
+  { id: '5', title: 'Startup MVP Development', description: 'Rapid prototyping and deployment to validate your product in the market.', icon: 'Rocket' },
+  { id: '6', title: 'CRM & Workflow Automation', description: 'Internal tools and systems designed to eliminate manual bottlenecks.', icon: 'Settings' },
+  { id: '7', title: 'Social Growth Strategy', description: 'Data-driven approaches to LinkedIn and YouTube personal/brand growth.', icon: 'TrendingUp' },
+  { id: '8', title: 'Career Acceleration', description: 'Elite coaching and skill building for high-growth tech opportunities.', icon: 'Target' },
+];
+
+export const PROJECTS: Project[] = [
+  { id: 'p1', title: 'Enterprise Learning Management', category: 'LMS Architecture', description: 'A robust system serving 10k+ active learners with real-time analytics.', image: 'https://images.unsplash.com/photo-1516321318423-f06f85e504b3?q=80&w=800&auto=format&fit=crop' },
+  { id: 'p2', title: 'AI-Powered Business Intelligence', category: 'Data Science', description: 'Custom dashboards that turn raw data into actionable growth insights.', image: 'https://images.unsplash.com/photo-1518186285589-2f7649de83e0?q=80&w=800&auto=format&fit=crop' },
+  { id: 'p3', title: 'FinTech Startup MVP', category: 'Web Application', description: 'High-security payment gateway integration and user management portal.', image: 'https://images.unsplash.com/photo-1563986768609-322da13575f3?q=80&w=800&auto=format&fit=crop' },
+  { id: 'p4', title: 'Sales Automation Engine', category: 'CRM Suite', description: 'Automating the sales pipeline for lead generation and follow-up.', image: 'https://images.unsplash.com/photo-1552664730-d307ca884978?q=80&w=800&auto=format&fit=crop' },
+  { id: 'p5', title: 'Virtual Internship Management', category: 'Platform Design', description: 'Scalable system for tracking student progress and project deliverables.', image: 'https://images.unsplash.com/photo-1522202176988-66273c2fd55f?q=80&w=800&auto=format&fit=crop' },
+  { id: 'p6', title: 'Developer Portfolio Generator', category: 'Automation Tool', description: 'Automated deployment system for creating professional developer presence.', image: 'https://images.unsplash.com/photo-1498050108023-c5249f4df085?q=80&w=800&auto=format&fit=crop' },
+];
+
+export const TEAM_MEMBERS: TeamMember[] = [
+  { id: 't1', name: 'M Uday Kumar', role: 'Full Stack Java Developer', specialization: 'Frontend And Aptitude Trainer' },
+  { id: 't2', name: 'B Ashok', role: 'Full Stack Java Developer', specialization: 'Data Base Trainer' },
+  { id: 't3', name: 'K.C Balaji', role: 'Full Stack Java Developer', specialization: 'Backend Trainer' },
+];
+
 export const HUB_STATS = [
   { label: 'Learners', value: '1000+', icon: 'Users' },
   { label: 'Builds', value: '200+', icon: 'Monitor' },
   { label: 'Client Systems', value: '50+', icon: 'Briefcase' },
-  { label: 'Satisfaction', value: '95%', icon: 'CheckCircle' },
+  { label: 'Success Rate', value: '98%', icon: 'CheckCircle' },
 ];
